@@ -1,5 +1,7 @@
 # Nimbus — Programmation fonctionnelle appliquée aux données météo
 
+[Ouvrir la démo interactive Nimbus](https://maella513.github.io/Nimbus-portfolio/)
+
 Projet académique réalisé par Maëlla Makoulo dans le cadre du cycle ingénieur,
 spécialité IA & Data, à l’ESEO.
 
